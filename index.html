@@ -130,7 +130,7 @@
       <p><strong>Research Interest:</strong> <u>Agentic robotics</u> meets <u>real-world reinforcement learning</u>:
         robot agents that reason and plan over <u>long-horizon</u> tasks, and keep improving their manipulation skills
         through RL directly on physical robots.</p>
-      <p><strong>Robots:</strong> AgiBot G2, Franka, AgileX Piper, KUKA.</p>
+      <p><strong>Robots:</strong> AgiBot G2, Franka, Allegro Hand, AgileX Piper, KUKA.</p>
       <p>Email: ziqianww [AT] umich.edu</p>
     </div>
   </div>
@@ -139,7 +139,8 @@
 
   <h2 class="sectionheading">News</h2>
   <ul class="news">
-    <li>[12/2026] <a href="https://um-arm-lab.github.io/DEPO/">DEPO</a>, our real-world RL method for post-training VLAs in OOD environments, is released.</li>
+    <li>[12/2026] <a href="https://um-arm-lab.github.io/wisp/">WISP</a>, where an AI agent writes neural-network policies for a dexterous robot hand from a few real-world rollouts, is on <a href="https://arxiv.org/abs/2612.29333">arXiv</a>.</li>
+    <li>[12/2026] <a href="https://um-arm-lab.github.io/DEPO/">DEPO</a>, our real-world RL method for post-training VLAs in OOD environments, is on <a href="https://arxiv.org/abs/2612.15351">arXiv</a>.</li>
     <li>[09/2026] Joined the <a href="https://arm.eecs.umich.edu/">ARM Lab</a> at the University of Michigan as a research intern, advised by <a href="https://web.eecs.umich.edu/~dmitryb/">Prof. Dmitry Berenson</a>.</li>
     <li>[09/2026] Started my B.S.E. in Computer Science at the University of Michigan, Ann Arbor.</li>
     <li>[06/2026] <a href="https://arxiv.org/abs/2606.08015">Q-VGM</a>, our offline-to-online RL method for flow-matching VLAs, is on arXiv.</li>
@@ -154,14 +155,42 @@
 
   <div class="pub">
     <div class="media">
+      <a href="https://um-arm-lab.github.io/wisp/"><img src="/images/papers/wisp_thumb.jpg" alt="An Allegro robot hand turning a screwdriver, threading a nut onto a bolt, and rotating a tennis ball with policies written by WISP" width="1644" height="720"></a>
+    </div>
+    <div class="body">
+      <a class="title" href="https://um-arm-lab.github.io/wisp/">WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming</a><br>
+      <strong>Ziqian Wang</strong>*, Haoyang Wu*, Fan Yang*, Dmitry Berenson<br>
+      <span class="venue">arXiv preprint</span>, 2026
+      <div class="actions">
+        <a href="https://um-arm-lab.github.io/wisp/WISP.pdf">pdf</a> |
+        <button type="button" aria-expanded="false" aria-controls="wisp-abs">summary</button> |
+        <a href="https://arxiv.org/abs/2612.29333">arXiv</a> |
+        <a href="https://um-arm-lab.github.io/wisp/">project page</a>
+      </div>
+      <p class="abs" id="wisp-abs" hidden>
+        WISP (Weight-space Iterative Synthesis of Policies) is a new paradigm for synthesizing manipulation policies:
+        instead of writing code or sitting in the robot's control loop, an AI agent directly writes the weights of a
+        small neural-network policy and revises them between rollouts from video frames and sensor traces. There are
+        no demonstrations, no simulation, no reward function, and no gradients. On a real 16-DoF Allegro hand with
+        fingertip pressure sensors, WISP produces 20 Hz closed-loop policies for six dexterous tasks, such as turning
+        a screwdriver, threading a nut, and unscrewing a bottle cap, using only 2–13 rollouts and 3.3–20 minutes of
+        wall-clock time per task.
+      </p>
+    </div>
+  </div>
+
+  <div class="pub">
+    <div class="media">
       <a href="https://um-arm-lab.github.io/DEPO/"><img src="/images/papers/depo_fig1.png" alt="DEPO overview: a policy, dynamics model and value function are pretrained from demonstrations and guide real-world RL in an OOD environment, raising success from about 0% to 96.7% in 75 minutes" width="1304" height="740"></a>
     </div>
     <div class="body">
       <a class="title" href="https://um-arm-lab.github.io/DEPO/">DEPO: Efficient Real-World RL Post-Training in OOD Environments</a><br>
       Fan Yang*, <strong>Ziqian Wang</strong>*, Jialan Wu, Dmitry Berenson<br>
-      <span class="venue">Preprint</span>, 2026
+      <span class="venue">arXiv preprint</span>, 2026
       <div class="actions">
+        <a href="https://arxiv.org/pdf/2612.15351">pdf</a> |
         <button type="button" aria-expanded="false" aria-controls="depo-abs">summary</button> |
+        <a href="https://arxiv.org/abs/2612.15351">arXiv</a> |
         <a href="https://um-arm-lab.github.io/DEPO/">project page</a>
       </div>
       <p class="abs" id="depo-abs" hidden>
@@ -178,16 +207,17 @@
 
   <div class="pub">
     <div class="media">
-      <a href="https://arxiv.org/abs/2606.08015"><img src="/images/papers/qvgm_fig1.png" alt="Q-VGM overview: critic action-gradients are converted into velocity-field supervision for the flow-matching action expert" width="1600" height="652"></a>
+      <a href="https://wzzzzq.github.io/qvgm-site/"><img src="/images/papers/qvgm_fig1.png" alt="Q-VGM overview: critic action-gradients are converted into velocity-field supervision for the flow-matching action expert" width="1600" height="652"></a>
     </div>
     <div class="body">
-      <a class="title" href="https://arxiv.org/abs/2606.08015">Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA</a><br>
+      <a class="title" href="https://wzzzzq.github.io/qvgm-site/">Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA</a><br>
       <strong>Ziqian Wang</strong>, R. Zhang, Y. Liu, Xingjian Mao, Minqian Wang, Yao Mu<sup>†</sup><br>
       <span class="venue">Under Review</span>, 2026
       <div class="actions">
         <a href="https://arxiv.org/pdf/2606.08015">pdf</a> |
         <button type="button" aria-expanded="false" aria-controls="qvgm-abs">summary</button> |
-        <a href="https://arxiv.org/abs/2606.08015">arXiv</a>
+        <a href="https://arxiv.org/abs/2606.08015">arXiv</a> |
+        <a href="https://wzzzzq.github.io/qvgm-site/">project page</a>
       </div>
       <p class="abs" id="qvgm-abs" hidden>
         An offline-to-online RL framework for fine-tuning flow-matching VLAs (e.g., π<sub>0.5</sub>) that converts
@@ -228,7 +258,12 @@
   <div class="entry">
     <div class="row"><a class="org" href="https://arm.eecs.umich.edu/">ARM Lab, University of Michigan</a><span class="when">Sep 2026 – Present</span></div>
     <div class="row"><span class="role">Research Intern · Advisor: <a href="https://web.eecs.umich.edu/~dmitryb/">Prof. Dmitry Berenson</a></span><span>Ann Arbor, MI</span></div>
-    <div class="proj">DEPO (co-first author, preprint)</div>
+    <div class="proj">WISP (co-first author, arXiv preprint)</div>
+    <ul>
+      <li>Introduced a paradigm in which an AI agent directly writes and iteratively revises the weights of a small neural-network policy from real-world rollouts, with no demonstrations, simulation, reward function, or gradients.</li>
+      <li>On a real 16-DoF Allegro hand with tactile fingertips, obtained 20 Hz policies for six dexterous tasks using only 2–13 rollouts and 3.3–20 minutes per task.</li>
+    </ul>
+    <div class="proj">DEPO (co-first author, arXiv preprint)</div>
     <ul>
       <li>Proposed a real-world RL method for OOD environments that pretrains a latent dynamics model and a value function from existing demonstrations to steer exploration and provide model-based gradients to flow-matching VLAs (π<sub>0.5</sub>), with no additional demonstrations.</li>
       <li>On two contact-rich Franka tasks where the SFT policy nearly always fails, reached 96.7% and 73.3% success within 75 and 54 minutes of training, versus 56.7% and 13.3% for the strongest baseline.</li>
@@ -280,7 +315,7 @@
   <div class="skills">
     <p><strong>Programming:</strong> Python, C++ (NOIP First Prize), MATLAB</p>
     <p><strong>Frameworks:</strong> PyTorch, MuJoCo, Isaac Gym, ROS, Weights &amp; Biases</p>
-    <p><strong>Robots:</strong> AgiBot G2, Franka, AgileX Piper, KUKA</p>
+    <p><strong>Robots:</strong> AgiBot G2, Franka, Allegro Hand, AgileX Piper, KUKA</p>
   </div>
 
   <hr>
